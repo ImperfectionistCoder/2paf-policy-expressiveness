@@ -1,0 +1,12 @@
+policy_id,policy,source,query,position,date_retrieved,url
+P01,Simple Blood Pressure Monitor,Google Play search,blood pressure monitor,4,2026-10-27,https://simple-blood-pressure-monitor.web.app/privacy-policy.html
+P02,Blood Pressure Diary (Technobi),Google Play search,blood pressure monitor,5,2026-10-27,https://technobi.net/blood-pressure-diary-privacy-policy
+P03,ClarityDTX,Google Play search,diabetes tracker,within first 10,2026-10-27,https://claritydtx.com/privacy-policy/
+P04,Diabetes Tracker,Google Play search,diabetes tracker,within first 10,2026-10-27,https://sites.google.com/view/diabetes-tracker-app
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),Google Play search,heart rate monitor,12,2026-10-27,https://ithotshotss.blogspot.com/2025/11/heart-rate-blood-pressure-privacy-policy.html
+P06,Simple Heart Rate Monitor,Google Play search,heart rate monitor,16,2026-10-27,https://martinbezecny.github.io/shrm/privacy-android.html
+P07,Talli Baby,Google Play search,pregnancy tracker,not recorded,2026-10-27,https://talli.me/pages/privacy-policy
+P08,Hamila,Google Play search,pregnancy tracker,not recorded,2026-10-27,https://www.hamila.app/privacy-policy
+P09,AWS Privacy Notice (Oct 2025 version),proof of concept,,,2026-10-27,https://aws.amazon.com/privacy/aws-privacy-prior-20251016/
+P10,Oura,wearable,,,2026-10-27,https://ouraring.com/privacy-policy
+P11,GlucoseInsights (synthetic),proof of concept,,,,policies/GlucoseInsights_privacy_policy_reconstructed.md

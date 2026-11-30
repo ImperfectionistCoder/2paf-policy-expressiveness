@@ -1,0 +1,166 @@
+policy_id,policy,item,requirement,label
+P01,Simple Blood Pressure Monitor,W,Whole policy,
+P01,Simple Blood Pressure Monitor,G1,Controller identity and contact,Met
+P01,Simple Blood Pressure Monitor,G2,Data protection officer contact,Not met
+P01,Simple Blood Pressure Monitor,G3,Purposes of processing,Met
+P01,Simple Blood Pressure Monitor,G4,Legal basis for processing,Met
+P01,Simple Blood Pressure Monitor,G5,Legitimate interests,Met
+P01,Simple Blood Pressure Monitor,G6,Recipients,Met
+P01,Simple Blood Pressure Monitor,G7,Transfers outside the EU and safeguards,Met
+P01,Simple Blood Pressure Monitor,G8,Retention period or criteria,Met
+P01,Simple Blood Pressure Monitor,G9,Data subject rights (all six),Met
+P01,Simple Blood Pressure Monitor,G10,Right to withdraw consent,Met
+P01,Simple Blood Pressure Monitor,G11,Right to complain to a supervisory authority,Met
+P01,Simple Blood Pressure Monitor,G12,"Whether providing data is required, and consequences",Met
+P01,Simple Blood Pressure Monitor,G13,Automated decision-making and profiling,Met
+P01,Simple Blood Pressure Monitor,G14,Condition for processing health data,Met
+P02,Blood Pressure Diary (Technobi),W,Whole policy,
+P02,Blood Pressure Diary (Technobi),G1,Controller identity and contact,Not met
+P02,Blood Pressure Diary (Technobi),G2,Data protection officer contact,Not met
+P02,Blood Pressure Diary (Technobi),G3,Purposes of processing,Met
+P02,Blood Pressure Diary (Technobi),G4,Legal basis for processing,Not met
+P02,Blood Pressure Diary (Technobi),G5,Legitimate interests,Not met
+P02,Blood Pressure Diary (Technobi),G6,Recipients,Met
+P02,Blood Pressure Diary (Technobi),G7,Transfers outside the EU and safeguards,N/a
+P02,Blood Pressure Diary (Technobi),G8,Retention period or criteria,Met
+P02,Blood Pressure Diary (Technobi),G9,Data subject rights (all six),Not met
+P02,Blood Pressure Diary (Technobi),G10,Right to withdraw consent,Not met
+P02,Blood Pressure Diary (Technobi),G11,Right to complain to a supervisory authority,Not met
+P02,Blood Pressure Diary (Technobi),G12,"Whether providing data is required, and consequences",Not met
+P02,Blood Pressure Diary (Technobi),G13,Automated decision-making and profiling,Not met
+P02,Blood Pressure Diary (Technobi),G14,Condition for processing health data,Not met
+P03,ClarityDTX,W,Whole policy,
+P03,ClarityDTX,G1,Controller identity and contact,Met
+P03,ClarityDTX,G2,Data protection officer contact,Not met
+P03,ClarityDTX,G3,Purposes of processing,Met
+P03,ClarityDTX,G4,Legal basis for processing,Met
+P03,ClarityDTX,G5,Legitimate interests,N/a
+P03,ClarityDTX,G6,Recipients,Met
+P03,ClarityDTX,G7,Transfers outside the EU and safeguards,Met
+P03,ClarityDTX,G8,Retention period or criteria,Met
+P03,ClarityDTX,G9,Data subject rights (all six),Not met
+P03,ClarityDTX,G10,Right to withdraw consent,Met
+P03,ClarityDTX,G11,Right to complain to a supervisory authority,Not met
+P03,ClarityDTX,G12,"Whether providing data is required, and consequences",Not met
+P03,ClarityDTX,G13,Automated decision-making and profiling,Not met
+P03,ClarityDTX,G14,Condition for processing health data,Met
+P04,Diabetes Tracker,W,Whole policy,
+P04,Diabetes Tracker,G1,Controller identity and contact,Not met
+P04,Diabetes Tracker,G2,Data protection officer contact,Not met
+P04,Diabetes Tracker,G3,Purposes of processing,Met
+P04,Diabetes Tracker,G4,Legal basis for processing,Not met
+P04,Diabetes Tracker,G5,Legitimate interests,Not met
+P04,Diabetes Tracker,G6,Recipients,Met
+P04,Diabetes Tracker,G7,Transfers outside the EU and safeguards,N/a
+P04,Diabetes Tracker,G8,Retention period or criteria,Met
+P04,Diabetes Tracker,G9,Data subject rights (all six),Not met
+P04,Diabetes Tracker,G10,Right to withdraw consent,Not met
+P04,Diabetes Tracker,G11,Right to complain to a supervisory authority,Not met
+P04,Diabetes Tracker,G12,"Whether providing data is required, and consequences",Not met
+P04,Diabetes Tracker,G13,Automated decision-making and profiling,Not met
+P04,Diabetes Tracker,G14,Condition for processing health data,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),W,Whole policy,
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G1,Controller identity and contact,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G2,Data protection officer contact,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G3,Purposes of processing,Met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G4,Legal basis for processing,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G5,Legitimate interests,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G6,Recipients,Met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G7,Transfers outside the EU and safeguards,N/a
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G8,Retention period or criteria,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G9,Data subject rights (all six),Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G10,Right to withdraw consent,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G11,Right to complain to a supervisory authority,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G12,"Whether providing data is required, and consequences",Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G13,Automated decision-making and profiling,Not met
+P05,Heart Rate: Blood Pressure (ITHOTSHOTS),G14,Condition for processing health data,Not met
+P06,Simple Heart Rate Monitor,W,Whole policy,Not applicable: no personal data collected
+P06,Simple Heart Rate Monitor,G1,Controller identity and contact,
+P06,Simple Heart Rate Monitor,G2,Data protection officer contact,
+P06,Simple Heart Rate Monitor,G3,Purposes of processing,
+P06,Simple Heart Rate Monitor,G4,Legal basis for processing,
+P06,Simple Heart Rate Monitor,G5,Legitimate interests,
+P06,Simple Heart Rate Monitor,G6,Recipients,
+P06,Simple Heart Rate Monitor,G7,Transfers outside the EU and safeguards,
+P06,Simple Heart Rate Monitor,G8,Retention period or criteria,
+P06,Simple Heart Rate Monitor,G9,Data subject rights (all six),
+P06,Simple Heart Rate Monitor,G10,Right to withdraw consent,
+P06,Simple Heart Rate Monitor,G11,Right to complain to a supervisory authority,
+P06,Simple Heart Rate Monitor,G12,"Whether providing data is required, and consequences",
+P06,Simple Heart Rate Monitor,G13,Automated decision-making and profiling,
+P06,Simple Heart Rate Monitor,G14,Condition for processing health data,
+P07,Talli Baby,W,Whole policy,
+P07,Talli Baby,G1,Controller identity and contact,Met
+P07,Talli Baby,G2,Data protection officer contact,Not met
+P07,Talli Baby,G3,Purposes of processing,Met
+P07,Talli Baby,G4,Legal basis for processing,Met
+P07,Talli Baby,G5,Legitimate interests,Not met
+P07,Talli Baby,G6,Recipients,Met
+P07,Talli Baby,G7,Transfers outside the EU and safeguards,Not met
+P07,Talli Baby,G8,Retention period or criteria,Not met
+P07,Talli Baby,G9,Data subject rights (all six),Met
+P07,Talli Baby,G10,Right to withdraw consent,Met
+P07,Talli Baby,G11,Right to complain to a supervisory authority,Met
+P07,Talli Baby,G12,"Whether providing data is required, and consequences",Met
+P07,Talli Baby,G13,Automated decision-making and profiling,Not met
+P07,Talli Baby,G14,Condition for processing health data,Not met
+P08,Hamila,W,Whole policy,
+P08,Hamila,G1,Controller identity and contact,Not met
+P08,Hamila,G2,Data protection officer contact,Not met
+P08,Hamila,G3,Purposes of processing,Met
+P08,Hamila,G4,Legal basis for processing,Not met
+P08,Hamila,G5,Legitimate interests,Not met
+P08,Hamila,G6,Recipients,Met
+P08,Hamila,G7,Transfers outside the EU and safeguards,Not met
+P08,Hamila,G8,Retention period or criteria,Met
+P08,Hamila,G9,Data subject rights (all six),Met
+P08,Hamila,G10,Right to withdraw consent,Met
+P08,Hamila,G11,Right to complain to a supervisory authority,Met
+P08,Hamila,G12,"Whether providing data is required, and consequences",Not met
+P08,Hamila,G13,Automated decision-making and profiling,Not met
+P08,Hamila,G14,Condition for processing health data,Not met
+P09,AWS Privacy Notice (Oct 2025),W,Whole policy,
+P09,AWS Privacy Notice (Oct 2025),G1,Controller identity and contact,Met
+P09,AWS Privacy Notice (Oct 2025),G2,Data protection officer contact,Met
+P09,AWS Privacy Notice (Oct 2025),G3,Purposes of processing,Met
+P09,AWS Privacy Notice (Oct 2025),G4,Legal basis for processing,Met
+P09,AWS Privacy Notice (Oct 2025),G5,Legitimate interests,Met
+P09,AWS Privacy Notice (Oct 2025),G6,Recipients,Met
+P09,AWS Privacy Notice (Oct 2025),G7,Transfers outside the EU and safeguards,Met
+P09,AWS Privacy Notice (Oct 2025),G8,Retention period or criteria,Met
+P09,AWS Privacy Notice (Oct 2025),G9,Data subject rights (all six),Met
+P09,AWS Privacy Notice (Oct 2025),G10,Right to withdraw consent,Met
+P09,AWS Privacy Notice (Oct 2025),G11,Right to complain to a supervisory authority,Met
+P09,AWS Privacy Notice (Oct 2025),G12,"Whether providing data is required, and consequences",Met
+P09,AWS Privacy Notice (Oct 2025),G13,Automated decision-making and profiling,Not met
+P09,AWS Privacy Notice (Oct 2025),G14,Condition for processing health data,N/a
+P10,Oura,W,Whole policy,
+P10,Oura,G1,Controller identity and contact,Met
+P10,Oura,G2,Data protection officer contact,Met
+P10,Oura,G3,Purposes of processing,Met
+P10,Oura,G4,Legal basis for processing,Met
+P10,Oura,G5,Legitimate interests,Met
+P10,Oura,G6,Recipients,Met
+P10,Oura,G7,Transfers outside the EU and safeguards,Met
+P10,Oura,G8,Retention period or criteria,Met
+P10,Oura,G9,Data subject rights (all six),Met
+P10,Oura,G10,Right to withdraw consent,Met
+P10,Oura,G11,Right to complain to a supervisory authority,Met
+P10,Oura,G12,"Whether providing data is required, and consequences",Met
+P10,Oura,G13,Automated decision-making and profiling,Met
+P10,Oura,G14,Condition for processing health data,Met
+P11,GlucoseInsights (synthetic),W,Whole policy,
+P11,GlucoseInsights (synthetic),G1,Controller identity and contact,Not met
+P11,GlucoseInsights (synthetic),G2,Data protection officer contact,Not met
+P11,GlucoseInsights (synthetic),G3,Purposes of processing,Met
+P11,GlucoseInsights (synthetic),G4,Legal basis for processing,Not met
+P11,GlucoseInsights (synthetic),G5,Legitimate interests,Not met
+P11,GlucoseInsights (synthetic),G6,Recipients,Met
+P11,GlucoseInsights (synthetic),G7,Transfers outside the EU and safeguards,N/A
+P11,GlucoseInsights (synthetic),G8,Retention period or criteria,Not met
+P11,GlucoseInsights (synthetic),G9,Data subject rights (all six),Not met
+P11,GlucoseInsights (synthetic),G10,Right to withdraw consent,Not met
+P11,GlucoseInsights (synthetic),G11,Right to complain to a supervisory authority,Not met
+P11,GlucoseInsights (synthetic),G12,"Whether providing data is required, and consequences",Not met
+P11,GlucoseInsights (synthetic),G13,Automated decision-making and profiling,Not met
+P11,GlucoseInsights (synthetic),G14,Condition for processing health data,Not met
