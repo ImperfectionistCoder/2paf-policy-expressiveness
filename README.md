@@ -59,4 +59,15 @@ To regenerate the keywords from the development set:
     python kwstats.py
     python select_keywords.py               # rewrites keywords.json (same result as included)
 
-
+- `review/mapping_protocol.md`, `review/table6_evidence.csv`
+  Inclusion criteria and mapping rules for the literature review, and the 13-study matrix (Table 6)
+  with the supporting location in each study for every mark.
+- `compliance/`
+  GDPR transparency compliance check (Section 4.3.3, Table 8; results in Section 5.7, Table 13).
+  - `annotation_guide.md`: the 14 requirements, labeling rules and applicability rules.
+  - `policies.csv`: the policies, how they were selected (query, position, date) and their links.
+  - `labels_annotator_A.csv`, `labels_annotator_B.csv`: the two annotators' labels. Annotator A reviewed
+    draft labels prepared with the help of a language model; annotator B labeled the nine real policies from scratch. The synthetic GlucoseInsights policy (P11) was labeled by annotator A only.
+  - `ground_truth.csv`: labels after resolving the disagreements.
+  - `agreement.py`: computes the agreement (Cohen's kappa) and the result per policy (`python compliance/agreement.py`).
+- `opp115/weights_comparison.py`: weighted vs equal-weight scores on the 115 OPP-115 policies (Section 5.6).
