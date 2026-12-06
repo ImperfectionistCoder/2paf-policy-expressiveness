@@ -1,0 +1,15 @@
+policy,category,section,supporting_text
+AWS,Data Collection,Personal Information We Collect,We collect your personal information in the course of providing AWS Offerings to you.
+AWS,Data Retention,Retention of Personal Information,"How long we retain specific personal information varies depending on the purpose for its use, and we will delete your personal information in accordance with applicable law."
+AWS,Data Sharing,How We Share Personal Information,"We share personal information only as described below and with Amazon.com, Inc. and the affiliates that Amazon.com, Inc. controls"
+AWS,Owner Access,Access and Choice,"You can view, update, and delete certain information about your account and your interactions with AWS Offerings."
+AWS,Owner Control,Access and Choice,You have choices about the collection and use of your personal information.
+AWS,Data Security,How We Secure Information,"At AWS, security is our highest priority."
+AWS,Regulatory Conformity,Additional Information for Certain Jurisdictions,"Amazon Web Services EMEA SARL is also the authorized representative of Amazon Web Services, Inc. in the EEA."
+Firebase,Data Collection,Examples of end-user data processed by Firebase,"Firebase Authentication: Passwords, Email addresses, Phone numbers, User agents, IP addresses"
+Firebase,Data Retention,Examples of end-user data processed by Firebase (Crashlytics),"Firebase Crashlytics keeps crash stack traces, extracted minidump data, and associated identifiers (including Crashlytics Installation UUIDs and Firebase installation IDs) for 90 days"
+Firebase,Data Sharing,International Data Transfers,shared under the Onward Transfer Principle with third parties for external processing on our behalf
+Firebase,Owner Access,Examples of end-user data processed by Firebase,many Firebase services offer the ability to request deletion of specific data
+Firebase,Owner Control,Firebase Service Data use by non-Firebase Google services,You can control whether your Firebase Service Data may be used by Google
+Firebase,Data Security,Data encryption,Firebase services encrypt data in transit using HTTPS and logically isolate customer data.
+Firebase,Regulatory Conformity,Firebase support for GDPR and CCPA,The GDPR imposes obligations on data controllers and data processors
