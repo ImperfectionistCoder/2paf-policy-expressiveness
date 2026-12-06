@@ -71,3 +71,20 @@ To regenerate the keywords from the development set:
   - `ground_truth.csv`: labels after resolving the disagreements.
   - `agreement.py`: computes the agreement (Cohen's kappa) and the result per policy (`python compliance/agreement.py`).
 - `opp115/weights_comparison.py`: weighted vs equal-weight scores on the 115 OPP-115 policies (Section 5.6).
+
+## What can and cannot be reproduced
+
+Reproducible from this repository:
+- Category weights, bootstrap intervals and sensitivity analysis (Tables 7 and 11): `scoring/`
+- Literature mapping protocol and evidence (Table 6): `review/`
+- Category detection and scoring on OPP-115 (Table 12, Section 5.6): `opp115/` (OPP-115 itself is obtained from its official source)
+- Coverage of the AWS, Firebase and GlucoseInsights policies (Table 10): `evidence/`, `policies/`
+- GDPR transparency compliance labels, agreement and results (Table 13): `compliance/`
+- AHP computation of the worked example (Section 5.8): `conflict/`
+
+Not released:
+- The CL2S4P conversion implementation (described in reference [8] of the paper). The S4P statements in Tables 5, 9 and 14 are illustrative; their semantic correctness was not evaluated.
+- The questionnaire-to-profile rules of the prototype.
+- The prototype's deployment and access-control configuration (AWS IoT Core, Lambda, S3, IAM, Firebase, Firestore).
+
+The prototype behavior described in Sections 5.1 and 5.2 therefore cannot be reproduced independently.
